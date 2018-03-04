@@ -1,1 +1,1 @@
-![test](https://i.gyazo.com/4fed8ed0638894ac1afdff67f58cfdec.png2Q==)
+https://github.com/Majo1996/Functioneel-ontwerp-KidSee-groep-F/wiki/App
