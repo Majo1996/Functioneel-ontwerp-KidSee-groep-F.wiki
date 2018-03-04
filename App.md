@@ -2,7 +2,7 @@ Hier vind je alle informatie over de app.
 
 ## algemene informatie  
 
-De app bestaat uit 4 hoofdschermen:
+De app bestaat uit 4 hoofdschermen deze schermen zullen ieder op hun eigen pagina verder worden uitgesplitst:
 *  Het ontdek scherm
 *  Het persoonlijke scherm
 *  Het Kidsee scherm
