@@ -1,4 +1,4 @@
-_[Klik hier](https://github.com/Majo1996/Functioneel-ontwerp-KidSee-groep-F/wiki) om terug naar het hoofdpagina te gaan._<br><br>
+_[Klik hier](https://github.com/Majo1996/Functioneel-ontwerp-KidSee-groep-F/wiki) om terug naar de hoofdpagina te gaan._<br><br>
 Welkom bij het Kidsee scherm.   
 Op dit scherm kan de gebruiker alle posts zien die geplaatst zijn in een bepaalde stad. Ook kan er worden gezocht naar bepaalde posts en kunnen er verschillende filters worden toegepast, zoals posts van een expert of een andere kind etc.   
 
