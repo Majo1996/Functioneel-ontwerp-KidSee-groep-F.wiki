@@ -15,7 +15,7 @@ In het CMS zijn er een paar onderdelen die je kan beheren. Hieronder worden ze g
 
 <br>
 Dit zijn de verschillende beheerschermen. Nu volgt een betere beschrijving van deze schermen.
-<br>
+<br><br>
 ***
 
 ### Stad
