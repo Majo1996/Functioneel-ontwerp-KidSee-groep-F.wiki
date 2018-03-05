@@ -26,7 +26,7 @@ Voor de stad kun je een naam meegeven, een beschrijving en bijbehorende foto's
 Er kan een route worden gemaakt tussen points of interest. Bij elke point of interest kan een opdracht worden gemaakt. Deze "Speurtocht editor" is voor iedereen beschikbaar, maar admins kunnen nog wat extra dingen (featured speurtocht? keuze uit extra soorten opdrachten? speciale rewards? moet nog besproken worden)
 
 ### Point of Interest
-Kan aangeven bij welke stad het hoort, welke locatie op google maps het heeft, hoe het heet en wat voor soort point of interest het is (welke categorie). Ook CRUD voor de verschillende categorieën van points of interest.
+Kan aangeven bij welke stad het hoort, welke locatie op google maps het heeft, hoe het heet en wat voor soort point of interest het is (welke categorie). Ook CRUD (Create/Read/Update/Delete) voor de verschillende categorieën van points of interest.
 
 ### Accounts 
 nieuwe expert/admin accounts maken, of bestaande accounts meer rechten geven of rechten wegnemen
