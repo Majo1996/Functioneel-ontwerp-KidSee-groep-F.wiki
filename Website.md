@@ -1,4 +1,9 @@
-# -test
-# -test
-## testy mctestface
-![test](https://i.gyazo.com/4fed8ed0638894ac1afdff67f58cfdec.png2Q==)
+
+# Algemene informatie  
+
+De website bestaat uit een aantal delen deze delen zullen ieder op hun eigen pagina verder worden uitgesplitst:
+*  Het content management deel
+*  De Kidsee website
+*  Het Kidsee scherm
+*  De kaart
+*  Instellingen
