@@ -1,4 +1,4 @@
-
+_[Klik hier](https://github.com/Majo1996/Functioneel-ontwerp-KidSee-groep-F/wiki) om terug naar het hoofdpagina te gaan._<br><br>
 # Algemene informatie  
 
 De website bestaat uit een aantal delen deze delen zullen ieder op hun eigen pagina verder worden uitgesplitst:
