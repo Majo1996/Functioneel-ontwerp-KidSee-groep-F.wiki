@@ -2,6 +2,6 @@
 # Algemene informatie  
 
 De website bestaat uit een aantal delen deze delen zullen ieder op hun eigen pagina verder worden uitgesplitst:
-*  Content management
+*  [Content management](https://github.com/Majo1996/Functioneel-ontwerp-KidSee-groep-F/wiki/Website---CMS)
 *  Posts beheren
 *  De Kidsee website
