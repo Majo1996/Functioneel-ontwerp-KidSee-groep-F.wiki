@@ -1,4 +1,4 @@
-_[Klik hier](https://github.com/Majo1996/Functioneel-ontwerp-KidSee-groep-F/wiki) om terug naar het hoofdpagina te gaan._<br><br>
+_[Klik hier](https://github.com/Majo1996/Functioneel-ontwerp-KidSee-groep-F/wiki) om terug naar de hoofdpagina te gaan._<br><br>
 
 Op dit scherm kan een gebruiker een kaart zien. De kaart laat je huidige locatie zien. <br>
 Op deze kaart worden points of interest weergeven.<br>
