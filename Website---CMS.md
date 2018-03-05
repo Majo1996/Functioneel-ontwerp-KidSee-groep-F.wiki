@@ -18,6 +18,7 @@ Dit zijn de verschillende beheerschermen. Nu volgt een betere beschrijving van d
 <br><br>
 ***
 
+
 ### Stad
 Voor de stad kun je een naam meegeven, een beschrijving en bijbehorende foto's
 
