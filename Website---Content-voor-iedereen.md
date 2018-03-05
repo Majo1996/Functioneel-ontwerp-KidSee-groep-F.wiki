@@ -1,4 +1,4 @@
-_[Klik hier](https://github.com/Majo1996/Functioneel-ontwerp-KidSee-groep-F/wiki) om terug naar het hoofdpagina te gaan._<br><br>
+_[Klik hier](https://github.com/Majo1996/Functioneel-ontwerp-KidSee-groep-F/wiki) om terug naar de hoofdpagina te gaan._<br><br>
 # Content voor iedereen
 
 In dit hoofdstuk vindt u informatie over content op de website die voor iedereen toegankelijk is. 
