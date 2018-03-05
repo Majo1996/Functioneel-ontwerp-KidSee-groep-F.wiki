@@ -4,7 +4,7 @@ Op dit scherm kan een gebruiker een kaart zien. De kaart laat je huidige locatie
 Op deze kaart worden points of interest weergeven zoals bijvoorbeeld:<br>
 * Restaurants
 * Musea
-* Vraag- en antwoord <br>
+* Vraag- en antwoord <br><br>
 Deze points of interest kunnen worden gefilterd op categorieën zoals: <br>
 * Restaurants
 * Musea
