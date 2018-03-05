@@ -3,7 +3,7 @@ Welkom op het ondekscherm.
 
 Vanaf dit scherm kan de gebruiker navigeren naar:
 
-# Eten
-# Wat is leuk?
-# Doen
-# Vraag en antwoord
+## Eten
+## Wat is leuk?
+## Doen
+## Vraag en antwoord
