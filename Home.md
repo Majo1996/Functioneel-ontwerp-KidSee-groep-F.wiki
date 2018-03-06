@@ -6,7 +6,7 @@ Op deze pagina vind u alle informatie over de Kidsee App/website.
 
 <dl>
 <dt>
-<a href="https://github.com/Majo1996/Functioneel-ontwerp-KidSee-groep-F/wiki/App"> App </a>
+<h3><a href="https://github.com/Majo1996/Functioneel-ontwerp-KidSee-groep-F/wiki/App"> App </a></h3>
 </dt>
 <dd><a href="https://github.com/Majo1996/Functioneel-ontwerp-KidSee-groep-F/wiki/Instellingen"> Instellingen </a></dd>
 <dd><a href="https://github.com/Majo1996/Functioneel-ontwerp-KidSee-groep-F/wiki/Kaart"> Kaart</a></dd>
@@ -16,7 +16,7 @@ Op deze pagina vind u alle informatie over de Kidsee App/website.
 </dl>
 <dl>
 <dt>
-<a href="https://github.com/Majo1996/Functioneel-ontwerp-KidSee-groep-F/wiki/Website"> Website</a>
+<h3><a href="https://github.com/Majo1996/Functioneel-ontwerp-KidSee-groep-F/wiki/Website"> Website</a></h3>
 </dt>
 <dd><a href="https://github.com/Majo1996/Functioneel-ontwerp-KidSee-groep-F/wiki/Website---CMS"> CMS</a></dd>
 <dd><a href="https://github.com/Majo1996/Functioneel-ontwerp-KidSee-groep-F/wiki/Website---Content-voor-iedereen"> Content voor iedereen</a></dd>
