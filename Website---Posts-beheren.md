@@ -49,6 +49,7 @@ In plaats van dat je meteen een lijst krijgt met alle posts die er bestaan, is e
 * Zoeken op ID - elke post heeft een ID die zichtbaar is voor admins. Deze kan op deze pagina ingevuld worden om meteen naar die post te gaan.
 * Zoeken op Point of Interest - selecteer een point of interest om alle posts in een lijst te tonen die bij die point of interest horen. Wellicht handig voor de organisaties die een account krijgen met admin rechten.
 * Zoeken op Gebruikersnaam / account-ID - bekijk alle posts van één gebruiker.
+* Zoeken op content van de post
 
 ### Post info / bewerken
 Je komt op deze pagina als je een post selecteert. In het begin zul je alleen de content van posts kunnen bewerken op deze pagina. Later zouden nog meer acties kunnen worden toegevoegd zoals: post pinnen, extra opmaak opties, acties tegen gebruikersaccount (bijvoorbeeld een account verbannen vanwege zijn posts).
