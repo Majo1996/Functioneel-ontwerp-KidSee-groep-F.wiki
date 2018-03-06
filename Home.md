@@ -1,6 +1,15 @@
 Welkom op de wikipedia van het Kidsee project van groep F.  
 Op deze pagina vind u alle informatie over de Kidsee App/website.
 
+## dingen die ik mis:
+* Veel termen worden nergens uitgelegd. Wat is een post? Point of interest in deze context? 
+* Als je het hebt over zoiets als account instellingen, licht dan toe wat deze instellingen zijn. Wat kan je allemaal aanpassen? 
+* De vragen zijn best wel een essentieel onderdeel, dit wordt echter compleet genegeerd in de hele wiki. 
+* What about push notificaties, dit wordt beschreven in de user stories maar zie ik hier nergens terug?
+* Wat voor accounts heb je?
+* Wat mag een expert?
+* Wat mag een admin dan een gebruiker niet mag
+* Posts beheren is helemaal leeg? Als hier niks over te vertellen valt maak die pagina dan niet.
 # table of contents
 
 
