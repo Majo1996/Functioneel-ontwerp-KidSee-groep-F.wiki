@@ -8,7 +8,7 @@ Op deze pagina vind u alle informatie over de Kidsee App/website.
 * What about push notificaties, dit wordt beschreven in de user stories maar zie ik hier nergens terug?
 * Wat voor accounts heb je?
 * Wat mag een expert?
-* Wat mag een admin dan een gebruiker niet mag
+* Wat mag een admin dat een gebruiker niet mag
 * Posts beheren is helemaal leeg? Als hier niks over te vertellen valt maak die pagina dan niet.
 # table of contents
 
