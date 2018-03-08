@@ -9,7 +9,7 @@ Dit is het persoonlijkescherm van een gebruiker.
 * Een post verwijderen
 
 ### Zoeken op posts
-De gebruiker kan zoeken in zijn eigen posts of posts die hij heeft 'opgeslagen'. De posts worden dan gefilterd op basis van een tekst die de gebruiker opgeeft. Er wordt gekeken naar zowel de titel als de inhoud.  
+De gebruiker kan zoeken in posts. Er kan aangegeven worden of hij alleen zijn eigen posts wil zien of alle posts. De posts worden dan gefilterd op basis van een tekst die de gebruiker opgeeft. Er wordt gekeken naar zowel de titel als de inhoud.  
 
 ### Post maken
 Op dit scherm kan de gebruiker ook een nieuwe post aanmaken. Een post bestaat altijd uit een onderwerp en content. Het onderwerp is een enkele regel tekst. De content kan bestaan uit tekst, video, fotomateriaal en/of een combinatie hiervan. Een post kan ook een 'doe-activiteit' bevatten. Wanneer de gebruiker tevreden is met de post drukt hij op de knop: 'Plaatsen', en wordt de post online gezet. 
