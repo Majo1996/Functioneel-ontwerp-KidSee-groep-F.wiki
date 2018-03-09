@@ -35,5 +35,7 @@ Op deze pagina vind u alle informatie over de Kidsee App/website.
 
 # Begrippen
 
-Post = Een post bestaat uit een titel en content, dit kan een vraag en een review(op een point of interest) zijn  
-Content = Tekst/Video/Fotomateriaal/Externe informatie bronnen/Locatie of een combinatie hiervan
+##### Post 
+Een post bestaat uit een titel en content, dit kan een vraag en een review(op een point of interest) zijn  
+##### Content 
+Tekst/Video/Fotomateriaal/Externe informatie bronnen/Locatie of een combinatie hiervan
