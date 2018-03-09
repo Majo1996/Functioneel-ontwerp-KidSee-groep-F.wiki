@@ -8,9 +8,7 @@ Op dit scherm kan de gebruiker zijn instellingen aanpassen.
 
 * Notificatie instellingen
 * Moeilijkheidsgraad
-`Wat voor impact heef moeilijkheidsgraad?`
 * Account instellingen
-`Wat kan je hier allemaal instelling, kan een gebruikersnaam aanpassen? Profielfoto?`
 * Opstartscherm instellen
 
 ### Notificatie instellingen
