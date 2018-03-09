@@ -2,7 +2,7 @@ _[Klik hier](https://github.com/Majo1996/Functioneel-ontwerp-KidSee-groep-F/wiki
 
 Op dit scherm kan de gebruiker zijn instellingen aanpassen.  
 
-### Instellingen
+## Instellingen
 
 * Notificatie instellingen
 * Moeilijkheidsgraad
