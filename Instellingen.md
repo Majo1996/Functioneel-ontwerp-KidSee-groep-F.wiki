@@ -40,5 +40,3 @@ Deze instelling maakt het mogelijk om het start scherm te veranderen naar een va
 *  [Het persoonlijk scherm](https://github.com/Majo1996/Functioneel-ontwerp-KidSee-groep-F/wiki/Persoonlijkscherm)
 *  [Het Kidsee scherm](https://github.com/Majo1996/Functioneel-ontwerp-KidSee-groep-F/wiki/Kidseescherm)
 *  [De kaart](https://github.com/Majo1996/Functioneel-ontwerp-KidSee-groep-F/wiki/Kaart)
-
-## Navigatie opties
