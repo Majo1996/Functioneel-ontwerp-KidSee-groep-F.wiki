@@ -1,5 +1,7 @@
 _[Klik hier](https://github.com/Majo1996/Functioneel-ontwerp-KidSee-groep-F/wiki) om terug naar de hoofdpagina te gaan._<br><br>
 
+Auteur: Daan
+
 Dit is het persoonlijkescherm van een gebruiker.   
 
 ## Functionaliteit
