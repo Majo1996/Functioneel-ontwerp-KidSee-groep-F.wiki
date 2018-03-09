@@ -38,9 +38,9 @@ Wanneer de applicatie opstart start het scherm automatisch op de Kidsee tijdlijn
 Deze instelling maakt het mogelijk om het start scherm te veranderen naar een van de mogelijke start schermen.
 
 #### Schermen
-* Persoonlijk scherm
-* Kidsee scherm
-* Ontdek scherm
-* Kaart scherm
+*  [Het ontdek scherm](https://github.com/Majo1996/Functioneel-ontwerp-KidSee-groep-F/wiki/Ontdekscherm)
+*  [Het persoonlijk scherm](https://github.com/Majo1996/Functioneel-ontwerp-KidSee-groep-F/wiki/Persoonlijkscherm)
+*  [Het Kidsee scherm](https://github.com/Majo1996/Functioneel-ontwerp-KidSee-groep-F/wiki/Kidseescherm)
+*  [De kaart](https://github.com/Majo1996/Functioneel-ontwerp-KidSee-groep-F/wiki/Kaart)
 
 ## Navigatie opties
