@@ -18,7 +18,7 @@ Bij de verschillende notificaties is het mogelijk om geluid en trillen individue
 
 #### Notificaties
 * Nieuwe Kidsee post
-* Nieuw antwoord op je vraag
+* Nieuw antwoord op je gestelde vraag
 
 ### Moeilijkheidsgraad
 Om de applicatie voor alle leeftijd groepen toegankelijk te maken is het mogelijk om de tekst in de applicatie aan te passen op basis van het niveau van een kind. Er zijn 3 verschillende groepen.
