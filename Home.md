@@ -35,4 +35,5 @@ Op deze pagina vind u alle informatie over de Kidsee App/website.
 
 # Begrippen
 
-Post
+Post = moet nog even gedefineerd worden
+<content> = Tekst/Video/Fotomateriaal/Externe informatie bronnen/Locatie of een combinatie hiervan
