@@ -9,3 +9,11 @@ Op dit scherm kan de gebruiker zijn instellingen aanpassen.
 `Wat voor impact heef moeilijkheidsgraad?`
 * Account instellingen
 `Wat kan je hier allemaal instelling, kan een gebruikersnaam aanpassen? Profielfoto?`
+
+### Notificatie instellingen
+
+### Moeilijkheidsgraad
+
+### Account instellingen
+
+## Navigatie opties
