@@ -1,5 +1,7 @@
 _[Klik hier](https://github.com/Majo1996/Functioneel-ontwerp-KidSee-groep-F/wiki) om terug naar de hoofdpagina te gaan._<br><br>
 
+Auteur: Mark de Jong
+
 Op dit scherm kan een gebruiker een kaart zien. De kaart laat je huidige locatie zien. <br>
 Op deze kaart worden points of interest weergeven.<br>
 Deze points of interest kunnen worden gefilterd op categorie. <br>
