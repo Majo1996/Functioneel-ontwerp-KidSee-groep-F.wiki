@@ -18,8 +18,7 @@ Bij de verschillende notificaties is het mogelijk om geluid en trillen individue
 #### Notificaties
 * Nieuwe Kidsee post
 * Nieuw antwoord op je vraag
-* Nieuw 
-*
+* Nieuw post op je tijdlijn
 
 ### Moeilijkheidsgraad
 
