@@ -11,6 +11,7 @@ Op dit scherm kan de gebruiker zijn instellingen aanpassen.
 `Wat voor impact heef moeilijkheidsgraad?`
 * Account instellingen
 `Wat kan je hier allemaal instelling, kan een gebruikersnaam aanpassen? Profielfoto?`
+* Opstartscherm instellen
 
 ### Notificatie instellingen
 Onder notificatie instellingen is het mogelijk om aan te passen hoe je notificaties krijgt.
@@ -20,10 +21,26 @@ Bij de verschillende notificaties is het mogelijk om geluid en trillen individue
 #### Notificaties
 * Nieuwe Kidsee post
 * Nieuw antwoord op je vraag
-* Nieuw post op je tijdlijn
 
 ### Moeilijkheidsgraad
+Om de applicatie voor alle leeftijd groepen toegankelijk te maken is het mogelijk om de tekst in de applicatie aan te passen op basis van het niveau van een kind. Er zijn 3 verschillende groepen.
+
+#### Leeftijd groepen
+* 4-6
+* 7-10
+* 10+
 
 ### Account instellingen
+Onder dit kopje vallen een aantal verschillende gegevens waaronder het aanpassen van het gekoppelde mailadres, het wachtwoord, avatar (profielfoto) aanpassen. 
+
+### Opstartscherm instellen
+Wanneer de applicatie opstart start het scherm automatisch op de Kidsee tijdlijn.
+Deze instelling maakt het mogelijk om het start scherm te veranderen naar een van de mogelijke start schermen.
+
+#### Schermen
+* Persoonlijk scherm
+* Kidsee scherm
+* Ontdek scherm
+* Kaart scherm
 
 ## Navigatie opties
