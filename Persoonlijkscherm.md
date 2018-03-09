@@ -22,9 +22,7 @@ De post kan tot 5 minuten naar plaatsing nog aangepast worden om eventuele foute
 Als de gebruiker ontevreden is over een gemaakte post kan hij ervoor kiezen deze te verwijderen. De gebruiker ziet altijd bij zijn eigen post een knop: 'verwijderen'. De gebruiker kan ook de post vinden via de zoek functie en deze dan verwijderen.
 
 ##  Navigatie opties
-De gebruiker kan vanuit dit scherm navigeren naar:
-* Instellingen
-* Kidsee scherm
+De gebruiker kan vanuit dit scherm navigeren naar instellingen
 
 
 
