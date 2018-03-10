@@ -29,7 +29,7 @@ Op deze pagina vind u alle informatie over de Kidsee App/website.
 </dt>
 <dd><a href="https://github.com/Majo1996/Functioneel-ontwerp-KidSee-groep-F/wiki/Website---CMS"> CMS</a></dd>
 <dd><a href="https://github.com/Majo1996/Functioneel-ontwerp-KidSee-groep-F/wiki/Website---Content-voor-iedereen"> Content voor iedereen</a></dd>
-<dd><a href="https://github.com/Majo1996/Functioneel-ontwerp-KidSee-groep-F/wiki/Website---Posts-beheren"> Posts beheren</a></dd>
+<dd><a href="https://github.com/Majo1996/Functioneel-ontwerp-KidSee-groep-F/wiki/Website-user-content-beheren"> Posts beheren</a></dd>
 
 </dl>
 
