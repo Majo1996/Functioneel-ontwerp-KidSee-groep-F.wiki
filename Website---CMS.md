@@ -1,6 +1,6 @@
 _[Klik hier](https://github.com/Majo1996/Functioneel-ontwerp-KidSee-groep-F/wiki) om terug naar de hoofdpagina te gaan._<br><br>
 # CMS
-Het CMS is alleen toegankelijk voor Admin accounts.<br>
+Het CMS is alleen toegankelijk voor admin en expert accounts.<br>
 Het bestaat uit twee delen: App content beheren en posts beheren. Deze pagina gaat over de app content. Klik [hier](https://github.com/Majo1996/Functioneel-ontwerp-KidSee-groep-F/wiki/Website---Posts-beheren) voor posts beheren.
 <br><br>
 ***
@@ -8,10 +8,10 @@ Het bestaat uit twee delen: App content beheren en posts beheren. Deze pagina ga
 ## Onderdelen
 In het CMS zijn er een paar onderdelen die je kan beheren. Hieronder worden ze genoemd op hiërarchische volgorde.
 
-* Stad
-* Opdrachten / Escaperooms / Speurtochten beheren (admin versie = meer uitgebreid?)
-* Point of Interest
-* Accounts 
+* Stad - alleen admin
+* Opdrachten / Escaperooms / Speurtochten beheren - alleen admin & experts (admin versie = meer uitgebreid?)
+* Point of Interest  - alleen admin & experts
+* Accounts - alleen admin
 
 <br>
 Dit zijn de verschillende beheerschermen. Nu volgt een betere beschrijving van deze schermen.
@@ -23,7 +23,7 @@ Dit zijn de verschillende beheerschermen. Nu volgt een betere beschrijving van d
 Voor de stad kun je een naam meegeven, een beschrijving en bijbehorende foto's
 
 ### Opdrachten / Escaperooms / Speurtochten beheren
-Er kan een route worden gemaakt tussen points of interest. Bij elke point of interest kan een opdracht worden gemaakt. Deze "Speurtocht editor" is voor iedereen beschikbaar, maar admins kunnen nog wat extra dingen (featured speurtocht? keuze uit extra soorten opdrachten? speciale rewards? moet nog besproken worden)
+Op de website is het mogelijk voor gebruikers om speurtochten te maken. Voor deze speurtocht editor is er ook een CMS onderdeel. Het is hier mogelijk voor admin en expert accounts om opdrachten aan en uit te zetten, namen van opdrachten te veranderen en plaatjes toe te voegen die gebruikt kunnen worden voor de opdrachten. Admins kunnen ook bepaalde features van de speurtocht editor aan en uit zetten voor bepaalde accountrollen.
 
 ### Point of Interest
 Kan aangeven bij welke stad het hoort, welke locatie op google maps het heeft, hoe het heet en wat voor soort point of interest het is (welke categorie). Ook CRUD (Create/Read/Update/Delete) voor de verschillende categorieën van points of interest.
