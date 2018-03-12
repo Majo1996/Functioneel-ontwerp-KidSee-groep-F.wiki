@@ -7,6 +7,7 @@ Welkom op het ontdekscherm.
 * Wat is leuk?
 * Doen
 * Vraag en atwoord  
+
 Vanaf dit scherm kan de gebruiker navigeren naar:
 `Fungeert dit scherm alleen als menu of gebeurt er hier meer? Volgens de requirements is dit aanzienlijk complexer`
 ## Eten
