@@ -5,7 +5,7 @@ Welkom bij het Kidsee scherm.
   * Naam
   * stad
   * typ gebruiker
-   
+* Rapporteren
 Op dit scherm kan de gebruiker alle posts zien die geplaatst zijn in een bepaalde stad. Ook kan er worden gezocht naar bepaalde posts en kunnen er verschillende filters worden toegepast, zoals posts van een expert of een andere kind etc.   
 `Kan er op specifieke dingen gefilterd worden? Denk aan nieuwste of populairste`
 
