@@ -2,7 +2,7 @@ _[Klik hier](https://github.com/Majo1996/Functioneel-ontwerp-KidSee-groep-F/wiki
 Welkom op het ontdekscherm.  
 
 
-##Functionaliteit
+## Functionaliteit
 * Eten
 * Wat is leuk?
 * Doen
