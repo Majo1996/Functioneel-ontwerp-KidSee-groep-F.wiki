@@ -1,7 +1,5 @@
 _[Klik hier](https://github.com/Majo1996/Functioneel-ontwerp-KidSee-groep-F/wiki) om terug naar de hoofdpagina te gaan._<br><br>
 
-Auteur: Edward
-
 # CMS
 Het CMS is alleen toegankelijk voor admin en expert accounts.<br>
 Het bestaat uit twee delen: App content beheren en user content beheren. Deze pagina gaat over de app content. Klik [hier](https://github.com/Majo1996/Functioneel-ontwerp-KidSee-groep-F/wiki/Website-user-content-beheren) voor posts beheren.
