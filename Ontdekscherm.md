@@ -19,7 +19,9 @@ Op dit scherm kunnen kinderen zien wat andere kinderen het leukst vinden. Ook hi
 
 ## Doen
 
-Kinderen kunnen eigen opdrachten maken en deze toevoegen, zodat andere kinderen deze opdrachten kunnen doen. Deze opdrachten zullen een waardering krijgen. Ook worden nieuwe opdrachten getoont om kinderen te stimuleren iets anders te proberen. 
+Op dit scherm kunnen kinderen opdrachten uitvoeren. Nieuwe opdrachten worden boven aan getoond om kinderen te stimuleren iets anders te proberen. Het is mogelijk om een waardering te geven aan een opdracht.
+
+Kinderen kunnen eigen opdrachten maken en deze toevoegen, zodat andere kinderen deze opdrachten kunnen doen. 
 
 ## Vraag & Antwoord
 #### Vraag
