@@ -18,3 +18,5 @@ Onderaan het scherm staan 4 navigatie opties:
 * Kidsee scherm
 * Ontdek scherm
 * Kaart scherm
+
+Rechts bovenin is het mogelijk te navigeren naar de instellingen.
