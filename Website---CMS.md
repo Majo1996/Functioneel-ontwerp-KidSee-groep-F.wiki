@@ -30,7 +30,7 @@ Voor de stad kun je de bepaalde data beheren:
 Op de website is het mogelijk voor gebruikers om speurtochten te maken. Voor deze speurtocht editor is er ook een CMS onderdeel. Het is hier mogelijk voor admin en expert accounts om opdrachten aan en uit te zetten, namen van opdrachten te veranderen en plaatjes toe te voegen die gebruikt kunnen worden voor de opdrachten. Admins kunnen ook bepaalde features van de speurtocht editor aan en uit zetten voor bepaalde accountrollen.
 
 ### Point of Interest
-Kan aangeven bij welke stad het hoort, welke locatie op google maps het heeft, hoe het heet en wat voor soort point of interest het is (welke categorie). Ook CRUD (Create/Read/Update/Delete) voor de verschillende categorieën van points of interest.
+Points of interest worden gebaseerd op google maps. Er kan informatie bij een point of interest worden toegevoegd door een expert of admin. 
 
 ### Accounts 
 nieuwe expert/admin accounts maken, of bestaande accounts meer rechten geven of rechten wegnemen
