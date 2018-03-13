@@ -21,8 +21,8 @@ Op dit scherm kunnen kinderen zien wat andere kinderen het leukst vinden. Ook hi
 
 Kinderen kunnen eigen opdrachten maken en deze toevoegen, zodat andere kinderen deze opdrachten kunnen doen. Deze opdrachten zullen een waardering krijgen. Ook worden nieuwe opdrachten getoont om kinderen te stimuleren iets anders te proberen. 
 
-## Vraag
-
+## Vraag & Antwoord
+#### Vraag
 Kinderen kunnen hier vragen stellen. Voordat een kind daadwerkelijk een vraag stelt kom hij eerst op een andere scherm waar het DENKNA principe wordt toegelicht.
 
 * Doet het er toe?
@@ -32,8 +32,7 @@ Kinderen kunnen hier vragen stellen. Voordat een kind daadwerkelijk een vraag st
 * is het Netjes?
 * is het Aardig?
 
-## Antwoord
-
+#### Antwoord
 Op elke vraag kan een antwoord gegeven worden. Deze antwoorden kunnen komen van:  
 
 * Experts
