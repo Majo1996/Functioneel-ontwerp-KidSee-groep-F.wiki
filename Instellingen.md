@@ -6,7 +6,7 @@ Op dit scherm kan de gebruiker zijn instellingen aanpassen.
 
 * Notificatie instellingen
 * Moeilijkheidsgraad
-* Account instellingen
+* Accountinstellingen
 * Opstartscherm instellen
 
 ### Notificatie instellingen
