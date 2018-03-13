@@ -20,7 +20,7 @@ De informatiepagina's zijn niet belangrijk voor de werking van de app. Ze zullen
 ***
 
 ### Speurtocht maken
-Alle gebruikers kunnen speurtochten maken. Deze kunnen gedeeld worden (= je krijgt een linkje naar de speurtocht) en/of gepubliceerd worden (ze komen in een lijst van speurtochten die iedereen kan bekijken in de app).<br>
+Alle gebruikers kunnen speurtochten maken. Deze kunnen gedeeld worden (je krijgt een linkje naar de speurtocht) en/of gepubliceerd worden (ze komen in een lijst van speurtochten die iedereen kan bekijken in de app).<br>
 Een speurtocht is een route bestaand uit 5-7 points of interest binnen een stad. Daarnaast heeft het een naam en een beschrijving.
 De speurtocht begint altijd met een verhaal of een filmpje. In het geval van een filmpje is het een embedded youtube filmpje.
 Bij elke point of interest is er een opdracht. Bij het maken van de speurtocht kan er gekozen worden uit een aantal opdracht templates. De volgende templates zijn voor iedereen beschikbaar:
