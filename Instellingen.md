@@ -23,7 +23,7 @@ Bij de verschillende notificaties is het mogelijk om geluid en trillen individue
 ### Moeilijkheidsgraad
 Om de applicatie voor alle leeftijd groepen toegankelijk te maken is het mogelijk om de tekst in de applicatie aan te passen op basis van het niveau van een kind. Er zijn 3 verschillende groepen.
 
-#### Leeftijd groepen
+#### Leeftijdsgroepen
 * 4-6
 * 7-10
 * 10+
