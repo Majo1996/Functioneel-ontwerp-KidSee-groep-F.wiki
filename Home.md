@@ -32,3 +32,5 @@ Een post bestaat uit een titel en content, dit kan een vraag en een review(op ee
 Tekst/Video/Fotomateriaal/Externe informatie bronnen/Locatie of een combinatie hiervan
 ##### Account
 Kind(gebruiker)/Expert/Admin
+##### Doe-activiteit
+Een activiteit die je kan doen, deze kan een speurtocht of een escaperoom zijn.
