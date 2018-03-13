@@ -10,7 +10,7 @@ Op dit scherm kan de gebruiker alle posts zien die geplaatst zijn in een bepaald
 
 
 ## Waardering
-De meest populaire posts komen bovenaan te staan. De waardering van een post wordt bepaald door te kijken naar hoe vaak een post is bekeken per week. 
+De meest populaire posts komen bovenaan te staan. De waardering van een post van een kind wordt bepaald door te kijken naar hoe vaak een post is bekeken per week. De posts van experts worden wel expliciet gewaardeerd.
 
 ## Post rapporteren
 De gebruiker kan hier ook posts rapporteren als hij deze aanstoondgevend vindt. Als dat gebeurt wordt de posts doorgestuurd naar de [Post beheer pagina](https://github.com/Majo1996/Functioneel-ontwerp-KidSee-groep-F/wiki/Website---Posts-beheren) waar deze wordt gereviewed.
