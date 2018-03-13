@@ -13,7 +13,7 @@ Deze kaart is interactief dit betekent dat je er op in- en uit kunt zoomen, rond
 
 ### Points of Interest weergeven
 Op deze kaart worden points of interest weergeven.<br>
-Wanneer er wordt geklikt op een point of interest komt er beknopte informatie en een rating tevoorschijn.
+Wanneer er wordt geklikt op een point of interest komt er beknopte informatie en een rating tevoorschijn. 
 Deze points of interest kunnen worden gefilterd op categorie. <br>
 
 #### Categorie
