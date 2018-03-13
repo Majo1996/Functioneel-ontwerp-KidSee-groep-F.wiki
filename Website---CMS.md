@@ -33,4 +33,4 @@ Op de website is het mogelijk voor gebruikers om speurtochten te maken. Voor dez
 Points of interest worden gebaseerd op google maps. Er kan informatie bij een point of interest worden toegevoegd door een expert of admin. 
 
 ### Accounts 
-nieuwe expert/admin accounts maken, of bestaande accounts meer rechten geven of rechten wegnemen
+Nieuwe expert/admin accounts maken, of bestaande accounts meer rechten geven of rechten wegnemen
