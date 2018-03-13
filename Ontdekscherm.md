@@ -9,7 +9,6 @@ Welkom op het ontdekscherm.
 * Vraag en atwoord  
 
 Vanaf dit scherm kan de gebruiker navigeren naar:
-`Fungeert dit scherm alleen als menu of gebeurt er hier meer? Volgens de requirements is dit aanzienlijk complexer`
 ## Eten
 
 Hier kunnen kinderen zien waar andere kinderen graag eten. Dit wordt gebaseert op een waardering die kinderen geven aan een bepaalde plek. Ook worden er plekken weergegeven die net nieuw zijn, zodat kinderen misschien iets nieuws kunnen proberen.
@@ -25,5 +24,3 @@ Kinderen kunnen eigen opdrachten maken en deze toevoegen, zodat andere kinderen 
 ## Vraag en antwoord
 
 Kinderen kunnen hier vragen stellen. Deze vragen kunnen beantwoord worden door andere kinderen of door experts.
-
-`Als dit pagina's zijn waarom zijn dit geen linkjes?`
