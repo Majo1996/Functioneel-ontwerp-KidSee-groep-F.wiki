@@ -19,7 +19,12 @@ Dit zijn de verschillende beheerschermen. Nu volgt een betere beschrijving van d
 
 
 ### Stad
-Voor de stad kun je een naam meegeven, een beschrijving en bijbehorende foto's
+Voor de stad kun je de bepaalde data beheren
+
+#### Data
+* naam
+* beschrijving 
+* bijbehorende foto's
 
 ### Opdrachten / Escaperooms / Speurtochten beheren
 Op de website is het mogelijk voor gebruikers om speurtochten te maken. Voor deze speurtocht editor is er ook een CMS onderdeel. Het is hier mogelijk voor admin en expert accounts om opdrachten aan en uit te zetten, namen van opdrachten te veranderen en plaatjes toe te voegen die gebruikt kunnen worden voor de opdrachten. Admins kunnen ook bepaalde features van de speurtocht editor aan en uit zetten voor bepaalde accountrollen.
