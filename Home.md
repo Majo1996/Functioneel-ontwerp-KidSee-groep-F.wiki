@@ -1,10 +1,6 @@
 Welkom op de wikipedia van het Kidsee project van groep F.  
 Op deze pagina vind u alle informatie over de Kidsee App/website.
 
-
-* Wat mag een expert?
-* Wat mag een admin dat een gebruiker niet mag
-* Posts beheren is helemaal leeg? Als hier niks over te vertellen valt maak die pagina dan niet.
 # Inhoudsopgave
 
 
