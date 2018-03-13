@@ -19,15 +19,15 @@ Bij de verschillende notificaties is het mogelijk om geluid en trillen individue
 * Nieuw antwoord op je gestelde vraag
 
 ### Moeilijkheidsgraad
-Om de applicatie voor alle leeftijd groepen toegankelijk te maken is het mogelijk om de tekst in de applicatie aan te passen op basis van het niveau van een kind. Er zijn 3 verschillende groepen.
+Om de applicatie voor alle leeftijdsgroepen toegankelijk te maken is het mogelijk om de tekst in de applicatie aan te passen op basis van het niveau van een kind. Er zijn 3 verschillende groepen.
 
 #### Leeftijdsgroepen
 * 4-6
 * 7-10
 * 10+
 
-### Account instellingen
-Onder dit kopje vallen een aantal verschillende gegevens waaronder het aanpassen van het gekoppelde mailadres, het wachtwoord, avatar (profielfoto) aanpassen. 
+### Accountinstellingen
+Onder dit kopje vallen een aantal verschillende gegevens waaronder het aanpassen van het gekoppelde mailadres, het wachtwoord en de avatar (profielfoto). 
 
 ### Opstartscherm instellen
 Wanneer de applicatie opstart start het scherm automatisch op de Kidsee tijdlijn.
