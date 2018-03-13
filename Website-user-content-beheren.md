@@ -1,7 +1,5 @@
 _[Klik hier](https://github.com/Majo1996/Functioneel-ontwerp-KidSee-groep-F/wiki) om terug naar de hoofdpagina te gaan._<br><br>
 
-Auteur: Edward
-
 # Posts beheren
 **Posts beheren** is een deel van de website die alleen toegankelijk is voor de admins. (Eigenlijk is het een onderdeel van het [CMS](https://github.com/Majo1996/Functioneel-ontwerp-KidSee-groep-F/wiki/Website---CMS))<br>
 Het doel van deze collectie van pagina's is om alle door gebruikers geplaatste media te kunnen bewerken of verwijderen. Ook kunnen hier wat andere acties uitgevoerd worden op posts.
