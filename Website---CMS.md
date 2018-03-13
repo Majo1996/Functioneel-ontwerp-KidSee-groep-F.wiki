@@ -19,7 +19,7 @@ Dit zijn de verschillende beheerschermen. Nu volgt een betere beschrijving van d
 
 
 ### Stad
-Voor de stad kun je de bepaalde data beheren
+Voor de stad kun je de bepaalde data beheren:
 
 #### Data
 * naam
