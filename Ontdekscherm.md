@@ -23,9 +23,9 @@ Kinderen kunnen eigen opdrachten maken en deze toevoegen, zodat andere kinderen 
 
 ## Vraag
 
-Kinderen kunnen hier vragen stellen. Voordat een kind daatwerkelijk een vraag stelt kom hij eerst op een andere scherm waar het DENKNA princiepe wordt toegelight.
+Kinderen kunnen hier vragen stellen. Voordat een kind daadwerkelijk een vraag stelt kom hij eerst op een andere scherm waar het DENKNA principe wordt toegelicht.
 
-* Doet her er toe?
+* Doet het er toe?
 * is het Eerlijk?
 * is het Nodig?
 * Klopt het?
