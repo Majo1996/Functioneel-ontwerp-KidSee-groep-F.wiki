@@ -6,7 +6,7 @@ Welkom op het ontdekscherm.
 * Eten
 * Wat is leuk?
 * Doen
-* Vraag en atwoord  
+* Vraag en antwoord  
 
 Vanaf dit scherm kan de gebruiker navigeren naar:
 ## Eten
