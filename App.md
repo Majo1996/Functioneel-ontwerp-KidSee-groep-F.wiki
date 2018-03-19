@@ -11,7 +11,7 @@ Hieronder is wat algemene informatie over het hoofdscherm te vinden.
 *   [Settings](https://github.com/Majo1996/Functioneel-ontwerp-KidSee-groep-F/wiki/Settings)
 
 ## Kaart
-Het hoofdscherm heeft net als het locatie scherm een kaart. Deze kaart zal de achtergrond zijn van de functionaliteit en navigatie op het scherm en laat ook je huidige locatie op de kaart zien met informatie om je heen.
+Het hoofdscherm heeft net als het locatie scherm een kaart. Deze kaart zal de achtergrond zijn van de functionaliteit en navigatie op het scherm en laat ook je huidige locatie op de kaart zien met informatie om je heen. Op deze kaart kun je inzoomen om naar het [Locatie scherm](https://github.com/Majo1996/Functioneel-ontwerp-KidSee-groep-F/wiki/Persoonlijkscherm) te gaan.
 
 Deze informatie is te verdelen onder 4 criteria, filters hiervoor kun je aan en uit zetten.
 * Opdrachten & puzzels
