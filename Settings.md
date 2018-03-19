@@ -1,5 +1,4 @@
 _[Klik hier](https://github.com/Majo1996/Functioneel-ontwerp-KidSee-groep-F/wiki) om terug naar de hoofdpagina te gaan._<br><br>
-Welkom op het ontdekscherm.  
 
 ## Settings
 Op het hoofdscherm is een instelling icoontje zichtbaar, er zijn een aantal settings aanpasbaar achter deze knop.
