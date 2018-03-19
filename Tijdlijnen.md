@@ -21,7 +21,7 @@ Op deze tijdlijn zijn de posts van Kidsee en experts te bekijken.
 Op de persoonlijke tijdlijn is het mogelijk om posts aan te maken en posts van vrienden te bekijken.
 
 ### Post maken 
-Op dit scherm kan de gebruiker ook een nieuwe post aanmaken. Een post bestaat altijd uit een onderwerp en content. Het onderwerp is een enkele regel tekst. De content kan bestaan uit tekst, video, fotomateriaal en/of een combinatie hiervan. Een post kan ook een 'doe-activiteit' bevatten. 
+Op deze tijdlijn vindt de gebruiker ook een knop om een nieuwe post aan te maken. Een post bestaat altijd uit een onderwerp en content. Het onderwerp is een enkele regel tekst. De content kan bestaan uit tekst, video, fotomateriaal en/of een combinatie hiervan. Een post kan ook een 'doe-activiteit' bevatten. 
 Het is mogelijk om een locatie toe te voegen aan een post, wanneer je een locatie toevoegt kun je hier ook een waardering aan geven.
 Wanneer de gebruiker tevreden is met de post drukt hij op de knop: 'Plaatsen', en wordt de post online gezet. 
 
