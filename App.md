@@ -7,5 +7,5 @@ De app bestaat uit 1 hoofdschermen dit hoofdscherm heeft een aantal functionalit
 *  [Hoofdscherm](https://github.com/Majo1996/Functioneel-ontwerp-KidSee-groep-F/wiki/Ontdekscherm)
 *  [Locatie scherm](https://github.com/Majo1996/Functioneel-ontwerp-KidSee-groep-F/wiki/Persoonlijkscherm)
 *  [Tijdlijnen](https://github.com/Majo1996/Functioneel-ontwerp-KidSee-groep-F/wiki/Persoonlijkscherm)
-*  [Settings](https://github.com/Majo1996/Functioneel-ontwerp-KidSee-groep-F/wiki/Persoonlijkscherm)
+*  [Settings](https://github.com/Majo1996/Functioneel-ontwerp-KidSee-groep-F/wiki/Settings)
 
