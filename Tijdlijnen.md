@@ -1,6 +1,6 @@
 _[Klik hier](https://github.com/Majo1996/Functioneel-ontwerp-KidSee-groep-F/wiki) om terug naar de hoofdpagina te gaan._<br><br>
 
-
+# Tijdlijnen
 Op het hoofdscherm zijn twee tijdlijnen zichtbaar. Namelijk de nieuws tijdlijn en de persoonlijke tijdlijn.
 Deze twee tijdlijnen hebben overkoepelende functionaliteit.
 
