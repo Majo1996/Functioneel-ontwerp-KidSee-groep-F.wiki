@@ -1,42 +1,29 @@
 _[Klik hier](https://github.com/Majo1996/Functioneel-ontwerp-KidSee-groep-F/wiki) om terug naar de hoofdpagina te gaan._<br><br>
 Welkom op het ontdekscherm.  
 
+## Settings
+Op het hoofdscherm is een instelling icoontje zichtbaar, er zijn een aantal settings aanpasbaar achter deze knop.
 
-## Functionaliteit
-* Eten
-* Wat is leuk?
-* Doen
-* Vraag en antwoord  
+* Notificatie instellingen
+* Moeilijkheidsgraad
+* Accountinstellingen
 
-Vanaf dit scherm kan de gebruiker navigeren naar:
-## Eten
+### Notificatie instellingen
+Onder notificatie instellingen is het mogelijk om aan te passen hoe je notificaties krijgt.
+Er zijn een aantal verschillende notificaties. 
+Bij de verschillende notificaties is het mogelijk om geluid en trillen individueel aan en uit te zetten.
 
-Hier kunnen kinderen zien waar andere kinderen graag eten. Dit wordt gebaseert op een waardering die kinderen geven aan een bepaalde plek. Ook worden er plekken weergegeven die net nieuw zijn, zodat kinderen misschien iets nieuws kunnen proberen.
+#### Notificaties
+* Nieuwe Kidsee post
+* Nieuw antwoord op je gestelde vraag
 
-## Wat is leuk?
+### Moeilijkheidsgraad
+Om de applicatie voor alle leeftijdsgroepen toegankelijk te maken is het mogelijk om de tekst in de applicatie aan te passen op basis van het niveau van een kind. Er zijn 3 verschillende groepen.
 
-Op dit scherm kunnen kinderen zien wat andere kinderen het leukst vinden. Ook hier wordt er gekeken naar de waardering van de locatie ( musuem, speeltuin, etc..). Als er een nieuwe locatie wordt geopend dan zal deze ook op dit scherm weergegeven worden.
+#### Leeftijdsgroepen
+* 4-6
+* 7-10
+* 10+
 
-## Doen
-
-Op dit scherm kunnen kinderen opdrachten uitvoeren. Nieuwe opdrachten worden boven aan getoond om kinderen te stimuleren iets anders te proberen. Het is mogelijk om een waardering te geven aan een opdracht.
-
-Kinderen kunnen eigen opdrachten maken en deze toevoegen, zodat andere kinderen deze opdrachten kunnen doen. 
-
-## Vraag & Antwoord
-#### Vraag
-Kinderen kunnen hier vragen stellen. Voordat een kind daadwerkelijk een vraag stelt kom hij eerst op een andere scherm waar het DENKNA principe wordt toegelicht.
-
-* Doet het er toe?
-* is het Eerlijk?
-* is het Nodig?
-* Klopt het?
-* is het Netjes?
-* is het Aardig?
-
-#### Antwoord
-Op elke vraag kan een antwoord gegeven worden. Deze antwoorden kunnen komen van:  
-
-* Experts
-* Kinderen
-* Beheerders
+### Accountinstellingen
+Onder dit kopje vallen een aantal verschillende gegevens waaronder het aanpassen van het gekoppelde mailadres, het wachtwoord en de avatar (profielfoto). 
