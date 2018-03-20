@@ -7,7 +7,8 @@ Op het hoofdscherm is er een icoontje aanwezig die hiernaartoe lijdt
 
 * Zoeken op posts
 * Een post maken
-* Een post verwijderen
+* Een eigen post verwijderen
+* Post rapporteren
 
 ### Zoeken op posts
 De gebruiker kan zoeken in posts. De posts worden dan gefilterd op basis van een tekst die de gebruiker opgeeft. Er wordt gekeken naar zowel de titel als de inhoud.  
@@ -19,6 +20,9 @@ Wanneer de gebruiker tevreden is met de post drukt hij op de knop: 'Plaatsen', e
 
 De post kan tot 5 minuten naar plaatsing nog aangepast worden om eventuele fouten te corrigeren. Hierna kan de post alleen nog maar verwijderd worden. 
 
-### Post verwijderen
+### Een eigen post verwijderen
 Als de gebruiker ontevreden is over een gemaakte post kan hij ervoor kiezen deze te verwijderen. De gebruiker ziet altijd bij zijn eigen post een knop: 'verwijderen'. De gebruiker kan ook de post vinden via de zoek functie en deze dan verwijderen.
+
+## Post rapporteren
+De gebruiker kan hier ook posts rapporteren als hij deze aanstoondgevend vindt. Als dat gebeurt wordt de posts doorgestuurd naar de [Post beheer pagina](https://github.com/Majo1996/Functioneel-ontwerp-KidSee-groep-F/wiki/Website---Posts-beheren) waar deze wordt gereviewed.
 
