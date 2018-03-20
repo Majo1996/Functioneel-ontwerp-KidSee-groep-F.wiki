@@ -4,6 +4,7 @@ Welkom bij het Kidsee scherm.
 ## Functionaliteit
 * Kaart weergeven
 * Points of Interest weergeven
+* Menu voor points of interest weergeven
 
 ### Kaart weergeven
 Op dit scherm kan een gebruiker een kaart zien. De kaart laat je huidige locatie zien. 
@@ -15,23 +16,13 @@ Op deze kaart worden points of interest weergeven.<br>
 Wanneer er wordt geklikt op een point of interest komt er beknopte informatie en een rating tevoorschijn. 
 Deze points of interest kunnen worden gefilterd op categorie. <br>
 
+### Menu voor points of interest weergeven
+Als een gebruiker lang op een POI (Point Of Interest) drukt, krijgt hij een menu naast zijn vinger. Uit die menu kan hij kiezen om de Opdrachten, Puzzles, Vraag & Antwoord, Raiting, Algemene Informatie en Vlogs & Fotos te bekijken die specifiek zijn voor die POI. 
+
 #### Categorie
 * Restaurants
 * Musea
 * Activiteiten  <br>
 
 
-# Functionaliteit
-* Zoeken  
-* Waardering
-* Posts rapporteren  
 
-## Zoeken
-Op dit scherm kan de gebruiker alle posts zien die geplaatst zijn in een bepaalde stad. Ook kan er worden gezocht naar bepaalde posts. Deze posts kunnen worden gefilterd op meeste populaire en op nieuwste.   
-
-
-## Waardering
-De meest populaire posts komen bovenaan te staan. De waardering van een post van een kind wordt bepaald door te kijken naar hoe vaak een post is bekeken per week. De posts van experts worden wel expliciet gewaardeerd.
-
-## Post rapporteren
-De gebruiker kan hier ook posts rapporteren als hij deze aanstoondgevend vindt. Als dat gebeurt wordt de posts doorgestuurd naar de [Post beheer pagina](https://github.com/Majo1996/Functioneel-ontwerp-KidSee-groep-F/wiki/Website---Posts-beheren) waar deze wordt gereviewed.
