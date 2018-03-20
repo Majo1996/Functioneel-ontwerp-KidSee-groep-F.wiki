@@ -12,7 +12,12 @@ Op het hoofdscherm is er een icoontje aanwezig die hiernaartoe lijdt
 * Posts rapporteren  
 
 ### Zoeken op posts
-De gebruiker kan zoeken in posts. De posts worden dan gefilterd op basis van een tekst die de gebruiker opgeeft. Er wordt gekeken naar zowel de titel als de inhoud.  
+De gebruiker kan zoeken in posts. De posts worden dan gefilterd op basis van een tekst die de gebruiker opgeeft. Er wordt gekeken naar zowel de titel als de inhoud. De gebruiker kan de posts ook filteren.
+
+#### Filters
+* Meest populaire
+* Onderwerpen
+* Nieuwste
 
 ### Post maken
 Op dit scherm kan de gebruiker ook een nieuwe post aanmaken. Een post bestaat altijd uit een onderwerp en content. Het onderwerp is een enkele regel tekst. De content kan bestaan uit tekst, video, fotomateriaal en/of een combinatie hiervan. Een post kan ook een 'doe-activiteit' bevatten. 
