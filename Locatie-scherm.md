@@ -13,16 +13,11 @@ Deze kaart is interactief dit betekent dat je er op in- en uit kunt zoomen, rond
 
 ### Points of Interest weergeven
 Op deze kaart worden points of interest weergeven.<br>
-Wanneer er wordt geklikt op een point of interest komt er beknopte informatie en een rating tevoorschijn. 
-Deze points of interest kunnen worden gefilterd op categorie. <br>
+Wanneer er wordt geklikt op een point of interest komt er een menu te voorschijn. 
 
 ### Menu voor points of interest weergeven
-Als een gebruiker lang op een POI (Point Of Interest) drukt, krijgt hij een menu naast zijn vinger. Uit die menu kan hij kiezen om de Opdrachten, Puzzles, Vraag & Antwoord, Raiting, Algemene Informatie en Vlogs & Fotos te bekijken die specifiek zijn voor die POI. 
+Als een gebruiker lang op een POI (Point Of Interest) drukt, krijgt hij een menu naast zijn vinger. Uit dit menu kan hij kiezen om de Opdrachten, Puzzles, Vraag & Antwoord, Raiting, Algemene Informatie en Vlogs & Fotos te bekijken die specifiek zijn voor de POI. 
 
-#### Categorie
-* Restaurants
-* Musea
-* Activiteiten  <br>
 
 
 
