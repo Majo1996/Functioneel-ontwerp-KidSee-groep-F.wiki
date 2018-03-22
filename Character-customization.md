@@ -1,7 +1,7 @@
 _[Klik hier](https://github.com/Majo1996/Functioneel-ontwerp-KidSee-groep-F/wiki) om terug naar de hoofdpagina te gaan._<br><br>
 
 ## Character customization
-Link naar deze scherm staat op de front-pagina van de app, deze scherm bevat een aantal acties 
+Op de hoofdpagina is een link naar dit scherm. Dit scherm bevat een aantal functies.
 
 ## Functionaliteit
 
