@@ -1,7 +1,7 @@
 _[Klik hier](https://github.com/Majo1996/Functioneel-ontwerp-KidSee-groep-F/wiki) om terug naar de hoofdpagina te gaan._<br><br>
 
 ## Vraag & Antwoord
-Op het hoofdscherm is er een icoontje aanwezig die hiernaartoe lijdt
+In het POI menu is er een icoontje aanwezig die hiernaartoe lijdt
 
 ## Functionaliteit
 
