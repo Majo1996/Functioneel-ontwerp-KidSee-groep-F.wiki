@@ -8,7 +8,7 @@ De link naar deze pagina is op de POI menu te vinden.
 * Puzzles kunnen beantwoorden/afmaken
 
 ### Puzzles kunnen bekijken
-Er zijn op dit scherm puzzles beschikbaar die door de medewerkers van Kidsee of experts van tevoren gemaakt zijn. Een gebruiker kan op deze pagina alle het informatie over de betreffende puzzle vinden.
+Er zijn op dit scherm puzzels beschikbaar die door de medewerkers van Kidsee of experts van tevoren gemaakt zijn. Een gebruiker kan op deze pagina alle het informatie over de betreffende puzzle vinden.
 
 ### Puzzles kunnen beantwoorden/afmaken
 Als een gebruiker een puzzle wil maken, kan die op het deze pagina doen. 
