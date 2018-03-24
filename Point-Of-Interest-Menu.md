@@ -10,8 +10,7 @@ Als je een Point Of Interest (POI) lang ingedrukt houdt, komt er een menu om jou
 ### POI specifiek patinas openmaken
 Er zijn op dit scherm vijf links beschikbaar die naar de volgende pagina's lijden. 
 
-* Opdrachten
-* Puzzles
+* Opdrachten & Puzzles
 * Vraag & Antwoord
 * Ratings
 * Algemene Informatie 
