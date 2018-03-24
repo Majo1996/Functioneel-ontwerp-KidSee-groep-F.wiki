@@ -2,14 +2,14 @@ _[Klik hier](https://github.com/Majo1996/Functioneel-ontwerp-KidSee-groep-F/wiki
 Welkom bij het Kidsee scherm. `Dit lijkt me niet kloppen`
 
 ## Vlogs & Foto's
-De link naar deze pagina is op de POI menu te vinden.
+De link naar deze pagina is op het POI menu te vinden.
 
 ## Functionaliteit
 * Foto's kunnen bekijken
 * Foto's kunnen maken en uploaden
 
 ### Foto's kunnen bekijken
-Er zijn op dit scherm foto's beschikbaar die de andere mensen op dit plek gemaakt hebben. De foto's kunnen gesorteerd worden op meest populair, onderwerpen etc.
+Er zijn op dit scherm foto's beschikbaar die andere mensen op deze plek gemaakt hebben. De foto's kunnen gesorteerd worden op meest populair, onderwerpen etc. `Nee niet etc beschrijf alles`
 
 ### Foto's kunnen maken en uploaden
-Als een gebruiker een foto wil toevoegen, kan die er een uploaden. De geüploade foto moet ter plekke gemaakt zijn. 
+Een gebruiker kan een foto uploaden. De geüploade foto moet ter plekke gemaakt zijn. 
