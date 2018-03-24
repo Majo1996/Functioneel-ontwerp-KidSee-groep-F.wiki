@@ -8,7 +8,7 @@ Als je een Point Of Interest (POI) ingedrukt houd verschijnt er een menu.
 * POI specifiek pagina's openmaken
 
 ### POI specifiek patinas openmaken
-Er zijn op dit scherm vijf links beschikbaar die naar de volgende pagina's lijden. 
+Er zijn op dit scherm vijf links beschikbaar die naar de volgende pagina's leiden. 
 
 * Opdrachten & Puzzles
 * Vraag & Antwoord
