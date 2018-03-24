@@ -10,6 +10,7 @@ Als je een Point Of Interest (POI) lang ingedrukt houdt, komt er een menu om jou
 ### POI specifiek patinas openmaken
 Er zijn op dit scherm vijf links beschikbaar die naar de volgende pagina's lijden. 
 
+<dd><a href="https://github.com/Majo1996/Functioneel-ontwerp-KidSee-groep-F/wiki/Vraag-&-Antwoord"> Vraag & Antwoord</a></dd>
 * Opdrachten & Puzzles
 * Vraag & Antwoord
 * Ratings
