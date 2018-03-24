@@ -18,10 +18,10 @@ Er zijn op dit scherm vijf links beschikbaar die naar de volgende pagina's leide
 
 ## Opdrachten & Puzzles
 
-<dd><a href="https://github.com/Majo1996/Functioneel-ontwerp-KidSee-groep-F/wiki/Opdrachten-&-Puzzles"> De informatie hierover is hierover te vinden</a></dd>
+<dd><a href="https://github.com/Majo1996/Functioneel-ontwerp-KidSee-groep-F/wiki/Opdrachten-&-Puzzles"> Klik hier voor meer informatie</a></dd>
 
 ## Vraag & Antwoord
-<dd><a href="https://github.com/Majo1996/Functioneel-ontwerp-KidSee-groep-F/wiki/Vraag-&-Antwoord"> De informatie hierover is hierover te vinden</a></dd>
+<dd><a href="https://github.com/Majo1996/Functioneel-ontwerp-KidSee-groep-F/wiki/Vraag-&-Antwoord"> Klik hier voor meer informatie</a></dd>
 
 ## Ratings
 `Wat is een rating in deze context?`
