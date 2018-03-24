@@ -2,7 +2,7 @@ _[Klik hier](https://github.com/Majo1996/Functioneel-ontwerp-KidSee-groep-F/wiki
 Hier vind je alle informatie over de app.  
 
 # Algemene informatie  
-Hieronder is wat algemene informatie over het hoofdscherm te vinden.
+Hieronder is algemene informatie over het hoofdscherm te vinden.
 
 ## Functionaliteit & Navigatie
 *   [Locatie scherm](https://github.com/Majo1996/Functioneel-ontwerp-KidSee-groep-F/wiki/Persoonlijkscherm)
