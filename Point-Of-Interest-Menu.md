@@ -13,6 +13,6 @@ Er zijn op dit scherm vijf links beschikbaar die naar de volgende pagina's lijde
 * Opdrachten
 * Puzzles
 * Vraag & Antwoord
-* Raiting
+* Rating
 * Algemene Informatie 
 * Vlogs & Fotos
