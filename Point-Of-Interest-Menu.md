@@ -24,6 +24,7 @@ Er zijn op dit scherm vijf links beschikbaar die naar de volgende pagina's leide
 <dd><a href="https://github.com/Majo1996/Functioneel-ontwerp-KidSee-groep-F/wiki/Vraag-&-Antwoord"> De informatie hierover is hierover te vinden</a></dd>
 
 ## Ratings
+`Wat is een rating in deze context?`
 Hier kan de rating van een point of interest bekeken worden.
 ## Algemene Informatie
 Een gebruiker kan op deze pagina alle informatie over de betreffende point of interest lezen
