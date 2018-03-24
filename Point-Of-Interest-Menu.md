@@ -17,9 +17,12 @@ Er zijn op dit scherm vijf links beschikbaar die naar de volgende pagina's lijde
 * Vlogs & Foto's
 
 ## Opdrachten & Puzzles
+
 <dd><a href="https://github.com/Majo1996/Functioneel-ontwerp-KidSee-groep-F/wiki/Opdrachten-&-Puzzles"> De informatie hierover is hierover te vinden</a></dd>
+
 ## Vraag & Antwoord
 <dd><a href="https://github.com/Majo1996/Functioneel-ontwerp-KidSee-groep-F/wiki/Vraag-&-Antwoord"> De informatie hierover is hierover te vinden</a></dd>
+
 ## Ratings
 Hier kan de rating van een point of interest bekeken worden.
 ## Algemene Informatie
