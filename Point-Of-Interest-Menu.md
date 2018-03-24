@@ -15,4 +15,4 @@ Er zijn op dit scherm vijf links beschikbaar die naar de volgende pagina's lijde
 * Vraag & Antwoord
 * Ratings
 * Algemene Informatie 
-* Vlogs & Fotos
+* Vlogs & Foto's
