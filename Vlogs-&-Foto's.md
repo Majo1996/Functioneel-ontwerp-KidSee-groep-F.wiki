@@ -9,7 +9,7 @@ De link naar deze pagina is op het POI menu te vinden.
 * Foto's kunnen maken en uploaden
 
 ### Foto's kunnen bekijken
-Er zijn op dit scherm foto's beschikbaar die andere mensen op deze plek gemaakt hebben. De foto's kunnen gesorteerd worden op meest populair, onderwerpen etc. `Nee niet etc beschrijf alles`
+Er zijn op dit scherm foto's beschikbaar die andere mensen op deze plek gemaakt hebben. De foto's kunnen gesorteerd worden op meest populair en onderwerpen.
 
 ### Foto's kunnen maken en uploaden
 Een gebruiker kan een foto uploaden.
