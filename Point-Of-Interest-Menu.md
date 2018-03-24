@@ -2,7 +2,7 @@ _[Klik hier](https://github.com/Majo1996/Functioneel-ontwerp-KidSee-groep-F/wiki
 Welkom bij het Kidsee scherm.
 
 ## Point Of Interest Menu
-Als een Point Of Interest (POI) lang ingedrukt houdt, komt er een menu om jouw vinger heen.
+Als je een Point Of Interest (POI) lang ingedrukt houdt, komt er een menu om jouw vinger heen.
 
 ## Functionaliteit
 * POI specifiek pagina's openmaken
