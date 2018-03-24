@@ -2,7 +2,7 @@ _[Klik hier](https://github.com/Majo1996/Functioneel-ontwerp-KidSee-groep-F/wiki
 Welkom bij het Kidsee scherm.
 
 ## Vlogs & Foto's
-De link naar deze pagina is om de POI menu te vinden.
+De link naar deze pagina is op de POI menu te vinden.
 
 ## Functionaliteit
 * Foto's kunnen bekijken
