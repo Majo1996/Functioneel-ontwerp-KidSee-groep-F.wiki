@@ -61,3 +61,7 @@ In principe is hier geen extra pagina voor. Posts zijn te verwijderen met een kn
 
 * verwijderde posts plaatsen in een prullenbak die je kunt bekijken. Zo kunnen fouten eventueel ongedaan gemaakt worden.
 * soft-verwijderen: in plaats van dat een post compleet verdwijnt, wordt hij vervangen met een bericht dat de post verwijderd is - eventueel met de reden waarom.
+
+
+### Vragen beantwoorden
+Er is een koppeling naar een pagina waar de gestelde vragen staan. Deze zijn gesorteerd op meest bekeken zodat de vragen waar kinderen het meest op zoeken als eerst beantwoord worden.
