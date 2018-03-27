@@ -6,6 +6,7 @@ In het POI menu is er een icoontje aanwezig die hiernaartoe lijdt
 ## Functionaliteit
 
 * Zoeken op posts
+* Vraag beantwoorden
 * Een post maken
 * Een eigen post verwijderen
 * Waardering
@@ -18,6 +19,9 @@ De gebruiker kan zoeken in posts. De posts worden dan gefilterd op basis van een
 * Meest populaire
 * Onderwerpen
 * Nieuwste
+
+### Vraag beantwoorden
+Wanneer de gebruiker een vraag heeft geopend is het mogelijk om de vraag te beantwoorden.
 
 ### Post maken
 Op dit scherm kan de gebruiker ook een nieuwe post aanmaken. Een post bestaat altijd uit een onderwerp en content. Het onderwerp is een enkele regel tekst. De content kan bestaan uit tekst, video, fotomateriaal en/of een combinatie hiervan. Een post kan ook een 'doe-activiteit' bevatten. 
