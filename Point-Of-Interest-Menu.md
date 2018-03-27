@@ -1,13 +1,13 @@
 _[Klik hier](https://github.com/Majo1996/Functioneel-ontwerp-KidSee-groep-F/wiki) om terug naar de hoofdpagina te gaan._<br><br>
 
-## Point Of Interest Menu
-Als je een Point Of Interest (POI) ingedrukt houd verschijnt er een menu.
+## Point of Interest Menu
+Als je een Point of Interest (PoI) ingedrukt houd verschijnt er een menu.
 
 ## Functionaliteit
-* POI specifiek pagina's openmaken
+* PoI specifiek pagina's openmaken
 
-### POI specifiek patinas openmaken
-Er zijn op dit scherm vijf links beschikbaar die naar de volgende pagina's leiden. 
+### POI specifiek pagina's openmaken
+Er zijn op dit scherm vijf links beschikbaar die naar de volgende pagina's leiden: 
 
 * Opdrachten & Puzzles
 * Vraag & Antwoord
@@ -15,7 +15,7 @@ Er zijn op dit scherm vijf links beschikbaar die naar de volgende pagina's leide
 * Algemene Informatie 
 * Vlogs & Foto's
 
-## Opdrachten & Puzzles
+## Opdrachten & Puzzels
 
 <dd><a href="https://github.com/Majo1996/Functioneel-ontwerp-KidSee-groep-F/wiki/Opdrachten-&-Puzzles"> Klik hier voor meer informatie</a></dd>
 
@@ -23,10 +23,10 @@ Er zijn op dit scherm vijf links beschikbaar die naar de volgende pagina's leide
 <dd><a href="https://github.com/Majo1996/Functioneel-ontwerp-KidSee-groep-F/wiki/Vraag-&-Antwoord"> Klik hier voor meer informatie</a></dd>
 
 ## Ratings
-Hier kan de rating van een point of interest bekeken worden.
+Hier kan de rating van een Point of Interest bekeken worden.
 
 ## Algemene Informatie
-Een gebruiker kan op deze pagina alle informatie over de betreffende point of interest lezen
+Een gebruiker kan op deze pagina alle informatie over het betreffende Point of Interest lezen
 
 ## Vlogs & Foto's
 <dd><a href="https://github.com/Majo1996/Functioneel-ontwerp-KidSee-groep-F/wiki/Vlogs-&-Foto's"> Klik hier voor meer informatie</a></dd>
