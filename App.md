@@ -5,9 +5,9 @@ Hier vind je alle informatie over de app.
 Hieronder is algemene informatie over het hoofdscherm te vinden.
 
 ## Functionaliteit & Navigatie
-*   [Locatie scherm](https://github.com/Majo1996/Functioneel-ontwerp-KidSee-groep-F/wiki/Persoonlijkscherm)
-*   [Tijdlijnen](https://github.com/Majo1996/Functioneel-ontwerp-KidSee-groep-F/wiki/Persoonlijkscherm)
-*   [Character customization](https://github.com/Majo1996/Functioneel-ontwerp-KidSee-groep-F/wiki/Persoonlijkscherm)
+*   [Locatie scherm](https://github.com/Majo1996/Functioneel-ontwerp-KidSee-groep-F/wiki/Locatie-scherm)
+*   [Tijdlijnen](https://github.com/Majo1996/Functioneel-ontwerp-KidSee-groep-F/wiki/Tijdlijnen)
+*   [Character customization](https://github.com/Majo1996/Functioneel-ontwerp-KidSee-groep-F/wiki/Character-customization)
 *   [Settings](https://github.com/Majo1996/Functioneel-ontwerp-KidSee-groep-F/wiki/Settings)
 
 ## Kaart
