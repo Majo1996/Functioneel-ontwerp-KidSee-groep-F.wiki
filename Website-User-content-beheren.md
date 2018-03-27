@@ -13,6 +13,7 @@ Om posts te kunnen beheren zijn er twee pagina's die een lijst van posts tonen. 
 * Posts Zoeken pagina
 * Post info / bewerken
 * Posts verwijderen
+* Vragen beantwoorden
 
 <br><br>
 ***
