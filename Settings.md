@@ -6,6 +6,7 @@ Op het hoofdscherm is een instelling icoontje zichtbaar, er zijn een aantal sett
 * Notificatie instellingen
 * Moeilijkheidsgraad
 * Accountinstellingen
+* Taal wijzigen
 
 ### Notificatie instellingen
 Onder notificatie instellingen is het mogelijk om aan te passen hoe je notificaties krijgt.
@@ -26,3 +27,7 @@ Om de applicatie voor alle leeftijdsgroepen toegankelijk te maken is het mogelij
 
 ### Accountinstellingen
 Onder dit kopje vallen een aantal verschillende gegevens waaronder het aanpassen van het gekoppelde mailadres, het wachtwoord en de avatar (profielfoto). 
+
+
+### Taal wijzigen
+Er is een setting waarin je de taal van de app kan wijzigen.
