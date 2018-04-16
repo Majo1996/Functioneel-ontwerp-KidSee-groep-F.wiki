@@ -13,6 +13,7 @@ Deze kaart is interactief dit betekent dat je er op in- en uit kunt zoomen, rond
 ### Points of Interest weergeven
 Op deze kaart worden points of interest weergeven.<br>
 Wanneer er wordt geklikt op een point of interest komt er een menu tevoorschijn. 
+De points of interest zijn gekoppeld aan een zoom niveau zodat overkoepelende points zoals steden zichtbaar zijn wanneer er uitgezoomd wordt en points zoals restaurants zichtbaar zijn wanneer er ingezoomd wordt.
 
 ### Menu voor points of interest weergeven
 Als een gebruiker lang op een POI (Point Of Interest) drukt, krijgt hij een menu naast zijn vinger. Uit dit menu kan hij kiezen om de Opdrachten, Puzzles, Vraag & Antwoord, Raiting, Algemene Informatie en Vlogs & Fotos te bekijken die specifiek zijn voor de POI. 
